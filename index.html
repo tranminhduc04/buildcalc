@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BuildCalc – Công cụ tính toán xây dựng</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="noprint"><h1>Build<span>Calc</span></h1><p>Hệ thống công cụ tính toán xây dựng – web tĩnh GitHub Pages</p></header>
+<nav id="groups" class="tabs noprint" aria-label="Nhóm chức năng"></nav>
+<main>
+  <div id="toolsView">
+    <nav id="tools" class="pills noprint" aria-label="Công cụ"></nav>
+    <div class="grid">
+      <section class="card">
+        <h2 id="toolTitle"></h2>
+        <form id="form" novalidate></form>
+        <div class="actions">
+          <button class="primary" type="submit" form="form">Tính toán</button>
+          <button type="button" id="btnReset">Làm mới</button>
+        </div>
+        <div id="errors" role="alert"></div>
+      </section>
+      <section class="card" id="result"><p class="muted">Nhập thông số rồi bấm “Tính toán”.</p></section>
+    </div>
+  </div>
+  <div id="historyView" hidden>
+    <section class="card">
+      <h2>Lịch sử tính toán (lưu trên trình duyệt)</h2>
+      <div class="actions noprint">
+        <button type="button" id="btnCopy">Sao chép (dán vào Word)</button>
+        <button type="button" id="btnXlsx">Xuất Excel (.xlsx)</button>
+        <button type="button" id="btnPdf">In / Xuất PDF</button>
+        <button type="button" id="btnClear" class="danger">Xóa lịch sử</button>
+      </div>
+      <div id="historyTable"></div>
+    </section>
+  </div>
+</main>
+<footer class="noprint">Sản phẩm phục vụ học tập, kiểm tra nhanh và ước tính sơ bộ; không thay thế hồ sơ thiết kế được thẩm tra.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/calculators.js"></script>
+<script src="js/common.js"></script>
+<script src="js/export.js"></script>
+</body>
+</html>
